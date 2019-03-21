@@ -3,8 +3,11 @@
 
 
 
-![jlink](file/jlink.jpg)![swd](swd.jpg)
+![jlink](image/jlink.jpg)
 
-> 图片来自网络,侵删
+![swd](swd.jpg)
 
-#### 
+
+
+wiki图片测试
+
